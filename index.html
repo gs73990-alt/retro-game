@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Retro Handheld Arcade</title>
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="device-canvas" aria-label="3D retro handheld console"></canvas>
+      <main id="screen-root" aria-label="Console screen" tabindex="0"></main>
+      <section class="hud hud-top" aria-label="Arcade status">
+        <div>
+          <span class="hud-kicker">RETRO.DEVICE</span>
+          <strong id="hud-title">Booting</strong>
+        </div>
+        <div class="hud-actions">
+          <button id="fullscreen-button" type="button" title="Fullscreen">FULL</button>
+          <button id="sound-button" type="button" title="Toggle sound">SND</button>
+          <button id="motion-button" type="button" title="Toggle reduced motion">FX</button>
+        </div>
+      </section>
+      <section class="hud hud-bottom" aria-label="Controls">
+        <span>W/S or arrows: select</span>
+        <span>Enter/Space: launch</span>
+        <span>Esc: pause/back</span>
+        <span id="fps-readout">-- fps</span>
+      </section>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
+
